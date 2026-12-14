@@ -1,2 +1,2 @@
 token_id = "terraform@pve!terraform"
-toekn_secret = "SECRET_HERE"
+token_secret = "SECRET_HERE"

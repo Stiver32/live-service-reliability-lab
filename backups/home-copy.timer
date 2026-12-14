@@ -1,0 +1,9 @@
+[Unit]
+Description=Run home-copy nightly
+
+[Timer]
+OnCalendar=*-*-* 02:30
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,6 @@
+@AzerothMonitor_HostAddress = http://localhost:5039
+
+GET {{AzerothMonitor_HostAddress}}/azerothcorestatus
+Accept: text/plain
+
+###

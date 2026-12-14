@@ -1,0 +1,8 @@
+[Unit]
+Description=Back up Proxmox host config to NAS
+After=network-online.target remote-fs.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/host-config-backup.sh

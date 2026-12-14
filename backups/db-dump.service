@@ -1,0 +1,8 @@
+[Unit]
+Description=Nightly mysqldump of AzerothCore databases
+After=mysql.service
+Requires=mysql.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/db-dump.sh

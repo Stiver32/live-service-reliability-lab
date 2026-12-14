@@ -1,0 +1,14 @@
+[Unit]
+Description=Azeroth Monitor .NET Web API running on Ubuntu
+
+[Service]
+EnvironmentFile=/etc/azerothmonitor/azmonitorpassword.env
+WorkingDirectory=/home/ubuntu/AzerothMonitor/publish
+ExecStart= /usr/bin/dotnet /home/ubuntu/AzerothMonitor/publish/AzerothMonitor.dll --urls "http://*:5039"
+Restart=always
+KillSignal=SIGTERM
+SyslogIdentifier=dotnet-AzerothMonitor
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target
