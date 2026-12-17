@@ -71,8 +71,8 @@ flowchart LR
 | [`monitoring/`](monitoring/) | Prometheus scrape config |
 | [`backups/`](backups/) | Backup scripts and their systemd services and timers |
 | [`network/`](network/) | Proxmox `/etc/network/interfaces`: bridges, NAT, port forwards, firewall rules |
-| [`docs/incidents/`](docs/incidents/) | Incident write-ups (WIP) |
-| [`docs/runbooks/`](docs/runbooks/) | Step-by-step recovery procedures (WIP) |
+| `docs/incidents/` | Incident write-ups (WIP) |
+| `docs/runbooks/` | Step-by-step recovery procedures (WIP) |
 
 ---
 
